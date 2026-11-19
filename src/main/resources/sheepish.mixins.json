@@ -34,6 +34,7 @@
     "enigmaticlegacyplus.SpecialLootModifierMixin",
     "extended_industrialization.EIArmorMaterialsMixin",
     "fabric_transfer_api_v1.TransferApiNeoCompatMixin",
+    "feyflower.ClientHooksMixin",
     "frozenlib.AxeItemMixin",
     "frozenlib.BoneMealItemMixin",
     "frozenlib.GameDataMixin",
