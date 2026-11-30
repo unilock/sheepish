@@ -180,7 +180,6 @@ dependencies {
     compileOnly 'curse.maven:minestuck-224635:7923789'
     compileOnly 'maven.modrinth:mirthdew-encore:0.2.0.3.neoforge'
     compileOnly 'maven.modrinth:modern-industrialization:2.5.6'
-    compileOnly 'maven.modrinth:more-creeps-revival:1.0.1'
     compileOnly 'maven.modrinth:natures-aura:41.10'
     compileOnly 'maven.modrinth:no-mans-land:1.5.12'
     compileOnly 'curse.maven:overloaded-armor-bar-314002:5537850'
