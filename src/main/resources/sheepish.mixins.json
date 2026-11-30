@@ -103,6 +103,7 @@
     "frozenlib.TextureManagerMixin",
     "immersiveminimaps.GuiMixin",
     "lavender.ClientHooksMixin",
+    "minecraft.GlDebugMixin",
     "minecraft.SplashManagerMixin",
     "minecraft.WindowMixin",
     "minestuck.GoButtonMixin",
